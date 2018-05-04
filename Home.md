@@ -5,4 +5,8 @@ Byrjaði að skrifa Lög og flytjanda, byrjaði líka á gagnagrunninum
 Hélt áfram að vinna í gagnagrunninum
 
 2.5.2018
-Hélt áfram í gagnagrunninum, hélt áfram með fyrirspurnir
+Hélt áfram í gagnagrunninum
+
+4.5.2018
+Kláraði Gagnagrunn
+
