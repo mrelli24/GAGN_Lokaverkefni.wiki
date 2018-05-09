@@ -10,3 +10,6 @@ Hélt áfram í gagnagrunninum
 4.5.2018
 Kláraði Gagnagrunn
 
+5.5.2018
+Vann í git
+
